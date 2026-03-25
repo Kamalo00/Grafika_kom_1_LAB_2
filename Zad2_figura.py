@@ -20,13 +20,11 @@ while run:
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             run = False
-            
+        
     win.fill(BIALY)
-    
-    pygame.draw.rect(win, ZIELONY, (100, 100, 400, 400))
-    
-    pygame.draw.polygon(win, BIALY, ([300, 300], [100, 500], [500, 500]))
-    
+    pygame.draw.rect(win, NIEBIESKI, (100, 200, 400, 200))
+    pygame.draw.polygon(win, NIEBIESKI, ([300, 200], [200, 0], [400, 0]))
+    pygame.draw.polygon(win, NIEBIESKI, ([300, 400], [200, 600], [400, 600]))
     pygame.display.update()
 
 pygame.quit()
